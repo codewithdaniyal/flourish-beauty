@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 export function WhatsAppFAB() {
   const handleClick = () => {
     window.open(
-      "https://wa.me/923333927305?text=Hi, I would like to book an appointment at Flourish Salon",
+      "https://wa.me/923272532766?text=Hi, I would like to book an appointment at Flourish Salon",
       "_blank"
     );
   };

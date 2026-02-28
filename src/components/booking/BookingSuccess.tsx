@@ -39,7 +39,7 @@ export default function BookingSuccess() {
     const msg = encodeURIComponent(
       `Hi, I just booked at Flourish Salon!\n\nBooking ID: ${bookingId}\nService: ${selectedService?.name}\nBranch: ${selectedBranch?.name}\nDate: ${selectedDate?.toLocaleDateString("en-PK")}\nTime: ${selectedTime}\nName: ${customerName}\n\nPlease confirm my appointment. Thank you!`
     );
-    window.open(`https://wa.me/923333927305?text=${msg}`, "_blank");
+    window.open(`https://wa.me/923272532766?text=${msg}`, "_blank");
   };
 
   return (
